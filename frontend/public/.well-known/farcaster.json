@@ -1,0 +1,28 @@
+{
+  "frame": {
+    "version": "1",
+    "name": "Lowread",
+    "tagline": "Predict, stake, win",
+    "subtitle": "Binary prediction markets on Soneium",
+    "iconUrl": "https://lowread.app/icon.webp",
+    "homeUrl": "https://lowread.app",
+    "splashImageUrl": "https://lowread.app/splash.png",
+    "splashBackgroundColor": "#0c0c0f",
+    "heroImageUrl": "https://lowread.app/hero.webp",
+    "primaryCategory": "games",
+    "tags": ["prediction", "markets", "soneium", "usdsc"],
+    "webhookUrl": "https://lowread.app/api/webhook"
+  },
+  "startale": {
+    "manifestVersion": "2.3",
+    "screenCompatibility": {
+      "desktop": true,
+      "landscapeOnly": false
+    },
+    "featuredBannerImageUrl": "https://lowread.app/banner.webp",
+    "projectWebsite": "https://lowread.app",
+    "socialLinks": {
+      "twitter": "https://x.com/lowreadapp"
+    }
+  }
+}

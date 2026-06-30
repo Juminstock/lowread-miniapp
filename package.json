@@ -1,0 +1,11 @@
+{
+  "name": "lowread-miniapp",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter frontend dev",
+    "build": "pnpm --filter frontend build",
+    "backend": "pnpm --filter backend dev",
+    "compile": "pnpm --filter contracts compile",
+    "test:contracts": "pnpm --filter contracts test"
+  }
+}
